@@ -1,6 +1,6 @@
 # OMEW 资产使用条款
 
-> 本文件只适用于下列“受限资产”，不修改、替代或限制 OMEW 软件代码所采用的 AGPLNC-1.0。
+> 本文件只适用于下列“受限资产”，不修改、替代或限制 OMEW 软件代码所采用的 AGPL-3.0 NC。
 
 ## 1. 受限资产
 
@@ -48,13 +48,13 @@ Mew 官方美术依据 Mew 原运营方北京时代传浮科技授予的非商�
 
 ## 4. 商业部署必须移除受限资产
 
-OMEW 软件代码可以依照 AGPLNC-1.0 用于商业目的，但商业部署无权使用受限资产。开展任何商业活动前，部署者必须从源文件、构建产物、公开页面、应用图标、元数据及宣传材料中移除或替换全部受限资产。
+OMEW 软件代码可以依照 AGPL-3.0 NC 用于商业目的，但商业部署无权使用受限资产。开展任何商业活动前，部署者必须从源文件、构建产物、公开页面、应用图标、元数据及宣传材料中移除或替换全部受限资产。
 
 商业使用受限资产须另行取得相应权利人的书面许可。除本文件明确授予的权利外，其他权利均予保留；本文件不授予任何未明确列出的商标权。
 
 ## 5. `stamp-*` 第三方贴纸
 
-`assets/mew/` 与 `web/src/assets/mew/` 中以 `stamp-` 开头的第三方贴纸不属于受限资产，也不适用本非商业许可或 AGPLNC-1.0。仓库未取得且不能转授这些贴纸的著作权许可；文件存在于仓库中不表示获得授权。使用者必须自行取得许可，或在使用及分发 OMEW 前将其删除。
+`assets/mew/` 与 `web/src/assets/mew/` 中以 `stamp-` 开头的第三方贴纸不属于受限资产，也不适用本非商业许可或 AGPL-3.0 NC。仓库未取得且不能转授这些贴纸的著作权许可；文件存在于仓库中不表示获得授权。使用者必须自行取得许可，或在使用及分发 OMEW 前将其删除。
 
 ## 6. 免责声明
 
@@ -64,7 +64,7 @@ OMEW 软件代码可以依照 AGPLNC-1.0 用于商业目的，但商业部署无
 
 # OMEW Asset Use Terms (English reference translation)
 
-The OMEW software code is licensed under AGPLNC-1.0. These separate terms apply only to the Restricted Assets identified above. They do not modify the AGPLNC-1.0.
+The OMEW software code is licensed under AGPL-3.0 NC. These separate terms apply only to the Restricted Assets identified above. They do not modify the AGPL-3.0 NC.
 
 The Restricted Assets are the OMEW logo and favicon, and the Mew first-party artwork whose filenames do not begin with `stamp-`, including converted, modified, and derivative versions. They may be copied, modified, displayed, and distributed only as part of a non-commercial OMEW deployment that retains these terms and the related notices.
 
@@ -82,7 +82,7 @@ Non-intrusive advertising does not alone make a deployment commercial only when 
 
 Any advertising that does not meet these conditions, and any advertising revenue beyond necessary service costs, is commercial use.
 
-Commercial deployments may continue to use the AGPLNC-1.0-licensed code, but must remove or replace every Restricted Asset from source files, builds, public pages, application icons, metadata, and promotional materials before beginning commercial activity. Commercial use of a Restricted Asset requires separate written permission from the applicable rights holder.
+Commercial deployments may continue to use the AGPL-3.0 NC-licensed code, but must remove or replace every Restricted Asset from source files, builds, public pages, application icons, metadata, and promotional materials before beginning commercial activity. Commercial use of a Restricted Asset requires separate written permission from the applicable rights holder.
 
 Files beginning with `stamp-` are third-party stickers and receive no license from this repository. Their presence is not permission to use them. Obtain permission independently or remove them before using or distributing OMEW.
 

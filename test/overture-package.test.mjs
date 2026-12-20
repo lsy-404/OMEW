@@ -37,7 +37,7 @@ try {
   assert.deepEqual(readdirSync(output).sort(), ["overture.json", "overture.tar.gz", "overture.tar.gz.sha256"]);
   assert.equal(manifest.version, "9.8.7");
   assert.equal(manifest.tag, "v9.8.7");
-  assert.equal(manifest.license.id, "AGPLNC-1.0");
+  assert.equal(manifest.license.id, "LicenseRef-AGPL-3.0-NC");
   assert.equal(manifest.license.text, license);
   assert.equal(manifest.terms.required, true);
   assert.deepEqual(Object.keys(manifest.terms.texts).sort(), ["en", "zh-CN"]);
@@ -45,8 +45,8 @@ try {
   assert.ok(manifest.terms.texts.en.includes(nestedAssetTerms(sourceAssetTerms.en)), "English asset restrictions must be derived from ASSET-LICENSE.md without substantive duplication");
   assert.match(manifest.terms.texts["zh-CN"], /中文文本为控制文本；英文文本仅为参考翻译/);
   assert.match(manifest.terms.texts.en, /The Chinese text is controlling\. This English text is provided only as a reference translation\./);
-  assert.match(manifest.terms.texts["zh-CN"], /AGPLNC-1\.0/);
-  assert.match(manifest.terms.texts["zh-CN"], /AGPLNC-1\.0 第 13 条[\s\S]*相应源代码/);
+  assert.match(manifest.terms.texts["zh-CN"], /AGPL-3\.0 NC/);
+  assert.match(manifest.terms.texts["zh-CN"], /AGPL-3\.0 NC 第 13 条[\s\S]*相应源代码/);
   assert.match(manifest.terms.texts["zh-CN"], /保留适用的版权声明、许可证声明、免责声明及 NOTICE/);
   assert.match(manifest.terms.texts["zh-CN"], /仅接受纯自愿捐助不会单独使部署构成商业使用/);
   assert.match(manifest.terms.texts["zh-CN"], /非侵入式广告[\s\S]*不得超过部署的实际、合理的必要服务成本/);
@@ -57,7 +57,7 @@ try {
   assert.match(manifest.terms.texts["zh-CN"], /仅当您提供自定义域名时，部署器才会读取区域并创建或管理相应域名路由/);
   assert.match(manifest.terms.texts["zh-CN"], /仅在您提供自定义域名时，还需要相应区域的读取与路由写入权限/);
   assert.match(manifest.terms.texts["zh-CN"], /Worker 设置权限属于账户级权限[\s\S]*可能修改同一账户中的其他 Worker/);
-  assert.match(manifest.terms.texts.en, /AGPLNC-1\.0 Section 13[\s\S]*Corresponding Source/);
+  assert.match(manifest.terms.texts.en, /AGPL-3\.0 NC Section 13[\s\S]*Corresponding Source/);
   assert.match(manifest.terms.texts.en, /Only when you provide a custom domain does it read a zone and create or manage the corresponding domain route/);
   assert.match(manifest.terms.texts.en, /Only when you provide a custom domain does it also require read and route-write permissions for the corresponding zone/);
   assert.match(manifest.terms.texts.en, /account-scoped and can technically modify other Workers in the same account/);

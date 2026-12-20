@@ -52,15 +52,15 @@ function buildTerms(assetLicense) {
 
 > 中文文本为控制文本；英文文本仅为参考翻译。如有冲突，以中文文本为准。
 
-在 Overture 中确认本条款并部署、运行、修改或分发 OMEW，即表示您同意遵守本条款、AGPLNC-1.0 以及适用于第三方材料的条款。若您不同意，请不要部署或使用 OMEW。
+在 Overture 中确认本条款并部署、运行、修改或分发 OMEW，即表示您同意遵守本条款、AGPL-3.0 NC 以及适用于第三方材料的条款。若您不同意，请不要部署或使用 OMEW。
 
 ## 1. 软件代码与开源义务
 
-OMEW 软件代码采用 **AGPLNC-1.0**。完整许可证正文随应用清单提供，并以仓库中的 \`LICENSE\` 为准。
+OMEW 软件代码采用 **AGPL-3.0 NC**。完整许可证正文随应用清单提供，并以仓库中的 \`LICENSE\` 为准。
 
-- 您可以在 AGPLNC-1.0 允许的范围内运行、复制、修改和分发软件代码，包括用于商业目的；美术资产不因此获得 AGPLNC-1.0 许可，仍受下文的独立限制。
-- 如果您修改 OMEW，并通过计算机网络让用户与修改后的版本交互，必须依 AGPLNC-1.0 第 13 条向这些用户显著提供通过网络免费取得您所运行版本之相应源代码的方式。
-- 复制、修改或分发时必须保留适用的版权声明、许可证声明、免责声明及 NOTICE，不得对 AGPLNC-1.0 授予的权利施加额外限制。其他具体义务以 AGPLNC-1.0 正文为准。
+- 您可以在 AGPL-3.0 NC 允许的范围内运行、复制、修改和分发软件代码，包括用于商业目的；美术资产不因此获得 AGPL-3.0 NC 许可，仍受下文的独立限制。
+- 如果您修改 OMEW，并通过计算机网络让用户与修改后的版本交互，必须依 AGPL-3.0 NC 第 13 条向这些用户显著提供通过网络免费取得您所运行版本之相应源代码的方式。
+- 复制、修改或分发时必须保留适用的版权声明、许可证声明、免责声明及 NOTICE，不得对 AGPL-3.0 NC 授予的权利施加额外限制。其他具体义务以 AGPL-3.0 NC 正文为准。
 
 ## 2. 官方美术与第三方贴纸
 
@@ -76,21 +76,21 @@ ${nestMarkdown(assetTerms.zh)}
 
 ## 4. 按现状提供与无担保
 
-在适用法律允许的最大范围内，OMEW 软件、部署包、部署配方和相关材料均按“现状”及“可用”状态提供，不附带任何明示、默示或法定担保，包括适销性、特定用途适用性、权利完整性、不侵权、持续可用或无错误的担保。您自行承担部署和运行风险，并负责遵守 AGPLNC-1.0、资产条款、第三方许可、Cloudflare 条款及所在法域的法律。
+在适用法律允许的最大范围内，OMEW 软件、部署包、部署配方和相关材料均按“现状”及“可用”状态提供，不附带任何明示、默示或法定担保，包括适销性、特定用途适用性、权利完整性、不侵权、持续可用或无错误的担保。您自行承担部署和运行风险，并负责遵守 AGPL-3.0 NC、资产条款、第三方许可、Cloudflare 条款及所在法域的法律。
 `,
     en: `# OMEW Overture Deployment and Use Terms (English reference translation)
 
 > The Chinese text is controlling. This English text is provided only as a reference translation. If the texts conflict, the Chinese text prevails.
 
-By accepting these terms in Overture and deploying, running, modifying, or distributing OMEW, you agree to these terms, the AGPLNC-1.0, and the terms applicable to third-party materials. Do not deploy or use OMEW if you do not agree.
+By accepting these terms in Overture and deploying, running, modifying, or distributing OMEW, you agree to these terms, the AGPL-3.0 NC, and the terms applicable to third-party materials. Do not deploy or use OMEW if you do not agree.
 
 ## 1. Software code and open-source obligations
 
-The OMEW software code is licensed under the **AGPLNC-1.0**. The complete license text is supplied with the application manifest, and the repository's \`LICENSE\` file controls.
+The OMEW software code is licensed under the **AGPL-3.0 NC**. The complete license text is supplied with the application manifest, and the repository's \`LICENSE\` file controls.
 
-- You may run, copy, modify, and distribute the software code, including commercially, only as permitted by AGPLNC-1.0. Artwork receives no AGPLNC-1.0 license and remains subject to the separate restrictions below.
-- If you modify OMEW and users interact with that modified version remotely through a computer network, AGPLNC-1.0 Section 13 requires you to offer those users a prominent way to receive the Corresponding Source of the version you run, free of charge through the network.
-- When copying, modifying, or distributing the software, retain all applicable copyright notices, license notices, disclaimers, and NOTICE files, and do not impose further restrictions on rights granted by the AGPLNC-1.0. Refer to the AGPLNC-1.0 text for the complete obligations.
+- You may run, copy, modify, and distribute the software code, including commercially, only as permitted by AGPL-3.0 NC. Artwork receives no AGPL-3.0 NC license and remains subject to the separate restrictions below.
+- If you modify OMEW and users interact with that modified version remotely through a computer network, AGPL-3.0 NC Section 13 requires you to offer those users a prominent way to receive the Corresponding Source of the version you run, free of charge through the network.
+- When copying, modifying, or distributing the software, retain all applicable copyright notices, license notices, disclaimers, and NOTICE files, and do not impose further restrictions on rights granted by the AGPL-3.0 NC. Refer to the AGPL-3.0 NC text for the complete obligations.
 
 ## 2. Official artwork and third-party stickers
 
@@ -106,7 +106,7 @@ ${nestMarkdown(assetTerms.en)}
 
 ## 4. As-is provision and no warranty
 
-To the maximum extent permitted by applicable law, the OMEW software, deployment package, deployment recipe, and related materials are provided “as is” and “as available,” without express, implied, or statutory warranties, including warranties of merchantability, fitness for a particular purpose, title, non-infringement, continuous availability, or error-free operation. You assume all deployment and operational risks and are responsible for compliance with the AGPLNC-1.0, the asset terms, third-party licenses, Cloudflare terms, and applicable law.
+To the maximum extent permitted by applicable law, the OMEW software, deployment package, deployment recipe, and related materials are provided “as is” and “as available,” without express, implied, or statutory warranties, including warranties of merchantability, fitness for a particular purpose, title, non-infringement, continuous availability, or error-free operation. You assume all deployment and operational risks and are responsible for compliance with the AGPL-3.0 NC, the asset terms, third-party licenses, Cloudflare terms, and applicable law.
 `,
   };
 }
@@ -154,7 +154,7 @@ const manifest = {
   tag,
   buildTime,
   package: { artifact: "overture.tar.gz", sha256, bytes: archiveBytes.length },
-  license: { id: "AGPLNC-1.0", text: await readFile(join(root, "LICENSE"), "utf8") },
+  license: { id: "LicenseRef-AGPL-3.0-NC", text: await readFile(join(root, "LICENSE"), "utf8") },
   terms: { required: true, texts: buildTerms(assetLicense) },
   authModes: ["auto"],
   permissions: [
