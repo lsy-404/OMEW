@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
 
 const ROOT_STRONGHOLD_RE = /^[a-z0-9][a-z0-9-]{0,31}$/;
 
