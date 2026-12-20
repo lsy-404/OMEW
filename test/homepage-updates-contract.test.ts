@@ -34,7 +34,7 @@ describe('OMEW homepage updates contract', () => {
   })
 
   it('keeps the license boundary while sending visitors to the Overture deployer', () => {
-    expect(updatesView).toContain('AGPL-3.0 NC')
+    expect(updatesView).toContain('AGPL-3.0 under Responsible Source')
     expect(updatesView).toContain('非商业使用条款')
     expect(updatesView).toContain('https://overture.lsy-demo.workers.dev/?src=lsy-404%2FOMEW')
     expect(updatesView).not.toContain('href="https://github.com/wuyilingwei/OMEW"')
